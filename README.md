@@ -1,3 +1,5 @@
+# npm - https://www.npmjs.com/package/rehype-video-from-md-image
+
 # rehype-video-from-md-image
 
 A rehype plugin that transforms Markdown images with video file extensions (.mp4, .mov, .webm) into HTML video elements.

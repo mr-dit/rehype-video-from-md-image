@@ -1,6 +1,6 @@
 {
   "name": "rehype-video-from-md-image",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rehype plugin that transforms markdown images with video extensions into HTML video elements",
   "type": "module",
   "main": "dist/index.js",
@@ -29,26 +29,26 @@
     "video",
     "html"
   ],
-  "author": "",
+  "author": "mr-dit",
   "license": "MIT",
   "dependencies": {
-    "@types/hast": "^3.0.4",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.0.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^20.11.30",
+    "@types/hast": "^3.0.4",
     "jest": "^30.1.3",
     "ts-jest": "^29.4.3",
     "typescript": "^5.4.5"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/rehype-video-from-md-image.git"
+    "url": "https://github.com/mr-dit/rehype-video-from-md-image"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/rehype-video-from-md-image/issues"
+    "url": "https://github.com/mr-dit/rehype-video-from-md-image/issues"
   },
-  "homepage": "https://github.com/yourusername/rehype-video-from-md-image#readme"
+  "homepage": "https://github.com/mr-dit/rehype-video-from-md-image#readme"
 }
