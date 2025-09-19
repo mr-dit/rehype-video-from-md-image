@@ -1,0 +1,54 @@
+{
+  "name": "rehype-video-from-md-image",
+  "version": "0.1.0",
+  "description": "Rehype plugin that transforms markdown images with video extensions into HTML video elements",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "rehype",
+    "rehype-plugin",
+    "unified",
+    "markdown",
+    "video",
+    "html"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/hast": "^3.0.4",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.11.30",
+    "jest": "^30.1.3",
+    "ts-jest": "^29.4.3",
+    "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/rehype-video-from-md-image.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/rehype-video-from-md-image/issues"
+  },
+  "homepage": "https://github.com/yourusername/rehype-video-from-md-image#readme"
+}

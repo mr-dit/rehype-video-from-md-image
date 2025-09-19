@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+examples
+src
+tsconfig.json
+jest.config.js
+*.log
+.DS_Store
+coverage
